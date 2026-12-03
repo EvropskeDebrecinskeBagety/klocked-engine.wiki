@@ -25,5 +25,5 @@ congrats!
 ## 3. CHANGING THE NAME OF EXECUTABLE
 follow these steps:
 1. nano buildproject
-2. look for "build/klocked" on the last line then rename it "build/yourgame"
+2. look for "build/klocked" on the last line then rename it "build/yourgame" and also the last line
 3. CTRL+O, ENTER, CTRL+X
