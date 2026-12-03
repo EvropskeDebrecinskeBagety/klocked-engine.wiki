@@ -20,3 +20,10 @@ the only requirements are programs and extensions that you need ()
 
 now open the repo in vscode.
 congrats!
+
+(optional)
+## 3. CHANGING THE NAME OF EXECUTABLE
+follow these steps:
+1. nano buildproject
+2. look for "build/klocked" on the last line then rename it "build/yourgame"
+3. CTRL+O, ENTER, CTRL+X
