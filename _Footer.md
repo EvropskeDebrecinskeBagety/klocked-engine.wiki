@@ -1,0 +1,1 @@
+Copyright (c) 2026 filik19 - SOFTWARE UNDER MIT LICENSE
