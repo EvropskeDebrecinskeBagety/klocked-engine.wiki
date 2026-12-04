@@ -7,7 +7,7 @@ Anyway onto the basics.
 ## 1. CLONE
 ofcorse the first thing you need is the engine
 
-clone the engine by http:    https://github.com/filik19/klocked-engine.git
+clone the engine by http:    https://github.com/filik19/klocked-engine.git (or download it [here](https://github.com/filik19/klocked-engine/releases/latest))
 
 into a folder that you want.
 
