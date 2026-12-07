@@ -1,6 +1,6 @@
 # TROUBLESHOOTING
 
-## ERROR CODES // present in 1.5+ <br>
+## ERROR CODES // 1.5+ <br>
 MEMORYFAULT - 14 <br>
 GLFW - 15 <br>
 UNKNOWN - -1 <br>
