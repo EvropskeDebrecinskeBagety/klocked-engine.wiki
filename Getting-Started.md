@@ -17,6 +17,7 @@ the only requirements are programs and extensions that you need ()
 * VSCODE: https://code.visualstudio.com/
 * VSCODE C++ debugger: https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
 * gcc & g++: sudo pacman gcc g++ , or any other package managers (you can use the tutorial from the desc of the c++ debugger for win)
+- glfw wiki (not required but great) : https://www.glfw.org/docs/latest
 
 now open the repo in vscode.
 congrats!
