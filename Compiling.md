@@ -3,6 +3,7 @@ you just do
 
 sudo chmod +x buildproject.sh (if doing for first time)
 
-./buildproject
+./buildproject.sh for linux
+./buildwinproj.sh for windows
 
 this will automatically launch the game
