@@ -1,7 +1,8 @@
 # TROUBLESHOOTING
-
-## ERROR CODES // 1.5+ <br>
+<hr>
+## ERROR CODES <br>
 MEMORYFAULT - 14 <br>
 GLFW - 15 <br>
 UNKNOWN - -1 <br>
-ABOUTTOEXPLODE - 500 // never used but if seen... RUN BECAUSE IT IS GOING TO EXPLODE <br>
+REQUIREMENTS - 5 <br> // for more info contact the dev
+ABOUTTOEXPLODE - 500 // RUN BECAUSE IT IS GOING TO EXPLODE <br>
