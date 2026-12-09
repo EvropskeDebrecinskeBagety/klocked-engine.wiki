@@ -26,4 +26,4 @@ congrats!
 follow these steps:
 1. nano buildproject
 2. look for "build/klocked" then rename it "build/yourgame"
-3. save the damn file
+3. save the it file
